@@ -1,0 +1,109 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #74AAF8;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* =========================
+   CANVAS
+========================= */
+.canvas {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+/* =========================
+   GENERAL TEXT WRAPPER
+========================= */
+.text-wrapper {
+    position: absolute;
+}
+
+/* =========================
+   HAPPIEST
+========================= */
+.happiest-wrap {
+    left: 66px;
+    top: 131px;
+    transform: rotate(1deg);
+}
+
+.happiest {
+    position: absolute;
+    color: #EC494D;
+    font-family: "Super Meatball", "Pacifico", cursive;
+    font-size: 220px;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.happiest.blur {
+    filter: blur(35.2px);
+}
+
+.happiest.shadow {
+    text-shadow: -2px 6px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   BIRTHDAY
+========================= */
+.birthday-wrap {
+    left: 162px;
+    top: 359px;
+    transform: rotate(-2deg);
+}
+
+.birthday {
+    position: absolute;
+    color: #EC494D;
+    font-family: "Super Meatball", "Pacifico", cursive;
+    font-size: 172.97px;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.birthday.blur {
+    filter: blur(35.2px);
+}
+
+.birthday.shadow {
+    text-shadow: 2px 7px 5px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   SIGNATURE
+========================= */
+.signature-wrap {
+    left: 29px;
+    top: 1150px;
+    transform: rotate(-6deg);
+    text-align: center;
+}
+
+.signature {
+    position: absolute;
+    color: #74AAF8;
+    font-family: "Asteroid Blaster", sans-serif;
+    font-size: 99.26px;
+    font-weight: 400;
+    line-height: 104.22px;
+}
+
+.signature.blur {
+    filter: blur(200px);
+}
+
+.signature.shadow {
+    text-shadow: 9px 7px 2px rgba(0, 0, 0, 0.56);
+}
